@@ -2,9 +2,9 @@ import java.util.Scanner;
 
 public class Numbers {
     public static void main(String[] args) {
-        Scanner myObject = new Scanner(System.in);
 
-        try {
+
+        try (Scanner myObject = new Scanner(System.in)) {
             // Show choice menu
              System.out.println("Choose the type of number to enter:");
              System.out.println("1. Integer");
@@ -60,8 +60,6 @@ public class Numbers {
 
         } catch (Exception e) {
             System.out.println("An unexpected error occurred: " + e.getMessage());
-        } finally {
-            myObject.close(); // Always close scanner
         }
     }
 }
