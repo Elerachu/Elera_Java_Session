@@ -3,7 +3,6 @@ import java.util.Scanner;
 public class Numbers {
     public static void main(String[] args) {
 
-
         try (Scanner myObject = new Scanner(System.in)) {
             // Show choice menu
              System.out.println("Choose the type of number to enter:");
