@@ -16,6 +16,10 @@ public class Calculator {
         System.out.println(calc.add(2.5, 3.5));
         System.out.println(calc.add(1, 2, 3));
     }
+
+    public int subtract(int i, int i1) {
+        return i;
+    }
 }
 
 
